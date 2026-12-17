@@ -7,8 +7,6 @@ document.addEventListener("DOMContentLoaded", function () {
     const resultCount = document.getElementById("resultCount");
     const scrollTopBtn = document.getElementById("scrollTopBtn");
     const downloadBtn = document.getElementById("downloadBtn");
-    const loadedDateInput = document.getElementById("loadedDateInput");
-    const loadedDownloadBtn = document.getElementById("loadedDownloadBtn");
     const filterDropdown = document.getElementById("filterDropdown");
     const filterDropdownToggle = document.getElementById("filterDropdownToggle");
     const filterDropdownLabel = document.getElementById("filterDropdownLabel");
@@ -333,22 +331,6 @@ document.addEventListener("DOMContentLoaded", function () {
         }
 
         window.location.href = `/download?q=${encodeURIComponent(keyword)}&status=${encodeURIComponent(currentStatus)}`;
-    });
-
-    // ============================
-    // DOWNLOAD BY LOADED DATE
-    // ============================
-
-    loadedDownloadBtn.addEventListener("click", function () {
-
-        const loadedDate = loadedDateInput.value;
-
-        if (!loadedDate) {
-            alert("Please select a loaded date.");
-            return;
-        }
-
-        window.location.href = `/download?loaded_date=${encodeURIComponent(loadedDate)}`;
     });
 
     // ============================
